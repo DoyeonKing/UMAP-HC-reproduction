@@ -1,0 +1,11 @@
+{
+  "experiment_id": "20260725-025519-896525_paper_sliding_umap_hierarchical_s0",
+  "timestamp_utc": "2026-07-24T18:55:47.017798+00:00",
+  "config": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\configs\\fpga_no_delay_rsa.yaml",
+  "seed": 0,
+  "output_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-025519-896525_paper_sliding_umap_hierarchical_s0",
+  "metrics": "{\"silhouette\": 0.3764713406562805, \"davies_bouldin\": 0.5010742326779081, \"calinski_harabasz\": 202.05214525754593, \"cluster_sizes\": [1484, 54], \"paper_mapping_robust_edit_distance\": 460, \"sm_mapping_policy\": \"larger cluster -> S; smaller cluster -> M\", \"label_access\": \"prediction stage did not read /metadata/D values\"}",
+  "status": "completed",
+  "duration_sec": 27.121224,
+  "notes": "followup variant: W70_sliding_window_original"
+}

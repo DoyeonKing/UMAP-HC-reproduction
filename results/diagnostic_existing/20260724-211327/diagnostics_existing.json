@@ -1,0 +1,318 @@
+[
+  {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260724-201813-919092_paper_sliding_umap_hierarchical_s0",
+    "experiment_id": "20260724-201813-919092_paper_sliding_umap_hierarchical_s0",
+    "trace_dataset": "/traces/FPGA_RSA_noDelay_for_paper",
+    "trace_role": "for_paper_continuous",
+    "reference_operation_count": 1536,
+    "reference_semantics": "metadata/D unpacked with bitorder=big; every private-key bit emits S; bit=1 additionally emits M",
+    "reference_start_assumption": "trace_role=for_paper_continuous; drop_leading_operations=0; prepend_msb_one=False; prefix comparison starts at predicted operation index 0",
+    "reference_semantics_confirmed": true,
+    "segmentation_diagnostics": {
+      "candidate_peaks": 1537,
+      "selected_peaks": 1537,
+      "smoothing_window": 101,
+      "peak_distance": 1200,
+      "minimum_peak_height": 13.978182425743288,
+      "height_quantile": 0.85,
+      "minimum_peak_prominence": null,
+      "polarity": "absolute",
+      "selection": "all_candidates",
+      "returned_count": 1537,
+      "left_range": 796,
+      "right_range": 796,
+      "window_size": 120,
+      "estimated_operation_samples": 1592,
+      "mean_transition_width": 501.7091737150293,
+      "discarded_prefix_samples": 136,
+      "discarded_tail_samples": 812487,
+      "trace_role": "for_paper_continuous",
+      "reference_operation_count": 1536,
+      "detected_operation_count": 1537,
+      "detected_minus_reference": 1,
+      "length_min": 836,
+      "length_max": 2430,
+      "length_median": 1592.0
+    },
+    "feature_metadata": {
+      "n_segments": 1537,
+      "n_features": 2430,
+      "alignment": "paper_append_next",
+      "length_min": 836,
+      "length_max": 2430,
+      "length_mean": 1591.9121665582304,
+      "length_std": 178.83223664383155,
+      "segment_standardization": "none"
+    },
+    "embedding_metadata": {
+      "method": "umap",
+      "n_neighbors": 200,
+      "n_components": 2,
+      "metric": "euclidean",
+      "init": "spectral",
+      "random_state": 0,
+      "random_state_note": "reproducibility stability setting; not a paper-reported parameter",
+      "library_defaults": "UMAP parameters not explicitly listed here use umap-learn defaults",
+      "input_matrix_shape": [
+        1537,
+        2430
+      ],
+      "embedding_shape": [
+        1537,
+        2
+      ]
+    },
+    "clustering_metadata": {
+      "method": "hierarchical",
+      "linkage": "average",
+      "metric": "euclidean",
+      "n_clusters": 2
+    },
+    "metrics_internal": {
+      "silhouette": 0.49098020792007446,
+      "davies_bouldin": 0.5692137748834882,
+      "calinski_harabasz": 941.0024179763338,
+      "cluster_sizes": [
+        1307,
+        230
+      ],
+      "paper_mapping_robust_edit_distance": 283,
+      "grammar_diagnostic_robust_edit_distance": 283
+    },
+    "has_boundaries": true,
+    "has_rough_positions": true,
+    "has_segments": true,
+    "has_embedding": true,
+    "has_cluster_labels": true,
+    "has_predicted_operations": true,
+    "boundary_count": 1538,
+    "segment_count": 1537,
+    "segment_length_min": 836,
+    "segment_length_median": 1592.0,
+    "segment_length_max": 2430,
+    "first_boundary": 136,
+    "last_boundary": 2446905,
+    "rough_peak_count": 1537,
+    "peak_interval_min": 1219,
+    "peak_interval_median": 1592.0,
+    "peak_interval_max": 1833,
+    "cluster_sizes": {
+      "0": 1307,
+      "1": 230
+    },
+    "cluster_count": 2,
+    "segment_length_label_pearson": 0.3237960977900072,
+    "segment_length_by_cluster": {
+      "0": {
+        "count": 1307,
+        "mean": 1567.6212700841622,
+        "median": 1590.0
+      },
+      "1": {
+        "count": 230,
+        "mean": 1729.9478260869564,
+        "median": 1717.0
+      }
+    },
+    "operation_accuracy": null,
+    "prefix_aligned_diagnostic_accuracy": 0.5403645833333334,
+    "frequency_mapping_accuracy": 0.5403645833333334,
+    "best_permutation_accuracy": 0.5403645833333334,
+    "nmi": 0.05953168518747869,
+    "ari": -0.051104788557216355,
+    "compared_operations": 1536,
+    "predicted_operation_count": 1537,
+    "count_delta": 1,
+    "index_alignment_valid": false,
+    "paper_comparable": false,
+    "predicted_operations": 1537,
+    "true_operations": 1536,
+    "length_delta_predicted_minus_true": 1,
+    "operation_edit_distance": 347,
+    "operation_edit_insertions": 45,
+    "operation_edit_deletions": 44,
+    "operation_edit_substitutions": 258,
+    "strict_recovered_key_length": 1024,
+    "strict_bit_accuracy": 0.494140625,
+    "strict_complete_key_exact": false,
+    "robust_recovered_key_length": 1024,
+    "robust_bit_accuracy": 0.490234375,
+    "robust_complete_key_exact": false,
+    "robust_edit_distance": 283,
+    "robust_insertions": 283,
+    "robust_deletions": 0,
+    "robust_substitutions": 0,
+    "embedding_shape": [
+      1537,
+      2
+    ],
+    "embedding_cluster_silhouette_saved_labels": 0.49098020792007446,
+    "embedding_centroid_distance": 22.513715744018555,
+    "embedding_centroid_distance_over_mean_radius": 3.5136184789811056,
+    "segments_shape": [
+      1537,
+      2430
+    ],
+    "cluster_median_waveform_l2_distance": 1285.8212938650495,
+    "cluster_median_waveform_mean_abs_distance": 17.12903971193416,
+    "first_failure_stage": "segmentation_count_mismatch_or_trace_semantics_mismatch"
+  },
+  {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260724-202103-165810_paper_sliding_umap_hierarchical_s0",
+    "experiment_id": "20260724-202103-165810_paper_sliding_umap_hierarchical_s0",
+    "trace_dataset": "/traces/FPGA_RSA_noDelay_original",
+    "trace_role": "original",
+    "reference_operation_count": 1536,
+    "reference_semantics": "metadata/D unpacked with bitorder=big; every private-key bit emits S; bit=1 additionally emits M",
+    "reference_start_assumption": "trace_role=original; drop_leading_operations=0; prepend_msb_one=False; prefix comparison starts at predicted operation index 0",
+    "reference_semantics_confirmed": true,
+    "segmentation_diagnostics": {
+      "candidate_peaks": 1538,
+      "selected_peaks": 1538,
+      "smoothing_window": 101,
+      "peak_distance": 1200,
+      "minimum_peak_height": 30.267118811915232,
+      "height_quantile": 0.85,
+      "minimum_peak_prominence": null,
+      "polarity": "absolute",
+      "selection": "all_candidates",
+      "returned_count": 1538,
+      "left_range": 796,
+      "right_range": 796,
+      "window_size": 120,
+      "estimated_operation_samples": 1592,
+      "mean_transition_width": 642.149544863459,
+      "discarded_prefix_samples": 67231,
+      "discarded_tail_samples": 98660,
+      "trace_role": "original",
+      "reference_operation_count": 1536,
+      "detected_operation_count": 1538,
+      "detected_minus_reference": 2,
+      "length_min": 826,
+      "length_max": 2357,
+      "length_median": 1594.0
+    },
+    "feature_metadata": {
+      "n_segments": 1538,
+      "n_features": 2357,
+      "alignment": "paper_append_next",
+      "length_min": 826,
+      "length_max": 2357,
+      "length_mean": 1591.1762028608582,
+      "length_std": 326.96530642462307,
+      "segment_standardization": "none"
+    },
+    "embedding_metadata": {
+      "method": "umap",
+      "n_neighbors": 200,
+      "n_components": 2,
+      "metric": "euclidean",
+      "init": "spectral",
+      "random_state": 0,
+      "random_state_note": "reproducibility stability setting; not a paper-reported parameter",
+      "library_defaults": "UMAP parameters not explicitly listed here use umap-learn defaults",
+      "input_matrix_shape": [
+        1538,
+        2357
+      ],
+      "embedding_shape": [
+        1538,
+        2
+      ]
+    },
+    "clustering_metadata": {
+      "method": "hierarchical",
+      "linkage": "average",
+      "metric": "euclidean",
+      "n_clusters": 2
+    },
+    "metrics_internal": {
+      "silhouette": 0.46423134207725525,
+      "davies_bouldin": 0.7513470350840418,
+      "calinski_harabasz": 729.0946361185273,
+      "cluster_sizes": [
+        1345,
+        193
+      ],
+      "paper_mapping_robust_edit_distance": 364,
+      "grammar_diagnostic_robust_edit_distance": 364
+    },
+    "has_boundaries": true,
+    "has_rough_positions": true,
+    "has_segments": true,
+    "has_embedding": true,
+    "has_cluster_labels": true,
+    "has_predicted_operations": true,
+    "boundary_count": 1539,
+    "segment_count": 1538,
+    "segment_length_min": 826,
+    "segment_length_median": 1594.0,
+    "segment_length_max": 2357,
+    "first_boundary": 67231,
+    "last_boundary": 2514460,
+    "rough_peak_count": 1538,
+    "peak_interval_min": 1316,
+    "peak_interval_median": 1592.0,
+    "peak_interval_max": 1813,
+    "cluster_sizes": {
+      "0": 1345,
+      "1": 193
+    },
+    "cluster_count": 2,
+    "segment_length_label_pearson": 0.14245393121382702,
+    "segment_length_by_cluster": {
+      "0": {
+        "count": 1345,
+        "mean": 1573.5323420074349,
+        "median": 1592.0
+      },
+      "1": {
+        "count": 193,
+        "mean": 1714.1347150259066,
+        "median": 1757.0
+      }
+    },
+    "operation_accuracy": null,
+    "prefix_aligned_diagnostic_accuracy": 0.6529947916666666,
+    "frequency_mapping_accuracy": 0.6529947916666666,
+    "best_permutation_accuracy": 0.6529947916666666,
+    "nmi": 0.007733621409632274,
+    "ari": 0.03316610298985394,
+    "compared_operations": 1536,
+    "predicted_operation_count": 1538,
+    "count_delta": 2,
+    "index_alignment_valid": false,
+    "paper_comparable": false,
+    "predicted_operations": 1538,
+    "true_operations": 1536,
+    "length_delta_predicted_minus_true": 2,
+    "operation_edit_distance": 418,
+    "operation_edit_insertions": 30,
+    "operation_edit_deletions": 28,
+    "operation_edit_substitutions": 360,
+    "strict_recovered_key_length": 1024,
+    "strict_bit_accuracy": 0.4921875,
+    "strict_complete_key_exact": false,
+    "robust_recovered_key_length": 1024,
+    "robust_bit_accuracy": 0.4921875,
+    "robust_complete_key_exact": false,
+    "robust_edit_distance": 364,
+    "robust_insertions": 362,
+    "robust_deletions": 0,
+    "robust_substitutions": 2,
+    "embedding_shape": [
+      1538,
+      2
+    ],
+    "embedding_cluster_silhouette_saved_labels": 0.46423134207725525,
+    "embedding_centroid_distance": 22.26370620727539,
+    "embedding_centroid_distance_over_mean_radius": 2.661886066492683,
+    "segments_shape": [
+      1538,
+      2357
+    ],
+    "cluster_median_waveform_l2_distance": 4644.946316974302,
+    "cluster_median_waveform_mean_abs_distance": 58.72328353839627,
+    "first_failure_stage": "segmentation_count_mismatch_or_trace_semantics_mismatch"
+  }
+]

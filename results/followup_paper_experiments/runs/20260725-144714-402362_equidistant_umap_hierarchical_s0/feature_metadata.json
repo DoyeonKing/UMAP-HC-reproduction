@@ -1,0 +1,10 @@
+{
+  "n_segments": 1536,
+  "n_features": 1701,
+  "alignment": "paper_append_next",
+  "length_min": 1701,
+  "length_max": 1702,
+  "length_mean": 1701.25,
+  "length_std": 0.4330127018922193,
+  "segment_standardization": "none"
+}

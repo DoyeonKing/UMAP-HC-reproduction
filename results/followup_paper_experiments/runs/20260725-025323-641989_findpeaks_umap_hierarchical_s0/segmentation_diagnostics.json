@@ -1,0 +1,19 @@
+{
+  "candidate_peaks": 1538,
+  "selected_peaks": 1538,
+  "smoothing_window": 101,
+  "peak_distance": 1200,
+  "minimum_peak_height": 30.267118811915232,
+  "height_quantile": 0.85,
+  "minimum_peak_prominence": null,
+  "polarity": "absolute",
+  "selection": "all_candidates",
+  "returned_count": 1539,
+  "trace_role": "original",
+  "detected_operation_count": 1539,
+  "reference_operation_count_read_during_prediction": false,
+  "detected_minus_reference": null,
+  "length_min": 1316,
+  "length_max": 99946,
+  "length_median": 1592.0
+}

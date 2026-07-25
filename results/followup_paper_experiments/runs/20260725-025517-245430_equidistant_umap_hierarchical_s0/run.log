@@ -1,0 +1,14 @@
+2026-07-25 02:55:17,321 INFO stage=load start
+2026-07-25 02:55:17,365 INFO stage=load complete shape=(2613120,)
+2026-07-25 02:55:19,866 INFO stage=preprocess start
+2026-07-25 02:55:19,878 INFO stage=preprocess complete
+2026-07-25 02:55:19,878 INFO stage=segment start method=equidistant
+2026-07-25 02:55:19,878 INFO stage=features start
+2026-07-25 02:55:19,884 ERROR run failed
+Traceback (most recent call last):
+  File "D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\src\umaphc\experiment.py", line 360, in run_experiment
+    matrix, feature_meta = extract_aligned_segments(
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\src\umaphc\features.py", line 76, in extract_aligned_segments
+    raise ValueError(
+ValueError: Paper append-next alignment cannot reach the maximum segment length without padding/repeating; inspect the final segment boundary.

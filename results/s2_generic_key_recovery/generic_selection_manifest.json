@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-07-25T12:33:37.662147+00:00",
+  "files": {
+    "generic_selected_recovered_key.json": {
+      "sha256": "060db2907ab836a5b20027953e2ff2b13de56738556689a7f26c543fbe01cc8e",
+      "size_bytes": 3535
+    },
+    "public_verification_results.json": {
+      "sha256": "710a681f4698abeebea8c3666abe99572310e4c37a98b6624faacb2175e2f08d",
+      "size_bytes": 1876
+    }
+  },
+  "private_key_values_read_before_selection": false,
+  "stage": "generic_selection_manifest_before_D_evaluation"
+}

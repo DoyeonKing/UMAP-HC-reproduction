@@ -1,0 +1,17 @@
+{
+  "best_candidate_cost": 527.7362836539554,
+  "cost_gap_to_best": -17.871825952354584,
+  "created_at_utc": "2026-07-25T14:41:04.603967+00:00",
+  "deletion_count": 0,
+  "diagnostic_only": true,
+  "first_unreachable_bit": null,
+  "insertion_count": 3,
+  "private_key_values_read": true,
+  "stage": "true_key_constrained_path_audit",
+  "substitution_count": 33,
+  "true_key_deletion_cost": 0.0,
+  "true_key_insertion_cost": 4.674519964023645,
+  "true_key_observation_cost": 505.18993773757705,
+  "true_key_path_reachable": true,
+  "true_key_path_total_cost": 509.8644577016008
+}

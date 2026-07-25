@@ -1,0 +1,19 @@
+{
+  "cluster_sizes": {
+    "0": 544,
+    "1": 993
+  },
+  "contains_f0_or_periodicity_prior": false,
+  "created_at_utc": "2026-07-25T14:13:59.201176+00:00",
+  "distance": "mean of Euclidean distance to class centroid and class medoid",
+  "private_key_values_read": false,
+  "probability": "softmax over negative distances",
+  "score_source": "frozen S2 embedding.npy and cluster_labels.npy",
+  "semantic_mapping": {
+    "0": "M",
+    "1": "S"
+  },
+  "stage": "operation_soft_score_generation",
+  "temperature": 13.483863207540004,
+  "temperature_policy": "median nonzero absolute distance difference, no D used"
+}

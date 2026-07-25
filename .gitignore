@@ -1,0 +1,15 @@
+.venv/
+.conda-env/
+.audit-env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+tmp/
+checkpoints/
+logs/*.log
+results/runs/
+artifacts/cache/
+*.h5
+*.hdf5
+

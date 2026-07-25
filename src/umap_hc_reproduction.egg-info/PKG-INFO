@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: umap-hc-reproduction
+Version: 0.1.0
+Summary: Paper-description reimplementation of UMAP-HC for side-channel traces
+Requires-Python: <3.12,>=3.11
+Requires-Dist: numpy==1.26.4
+Requires-Dist: scipy==1.15.3
+Requires-Dist: h5py==3.11.0
+Requires-Dist: matplotlib==3.10.1
+Requires-Dist: pandas==2.2.3
+Requires-Dist: scikit-learn==1.6.1
+Requires-Dist: umap-learn==0.5.7
+Requires-Dist: pynndescent==0.5.13
+Requires-Dist: numba==0.61.2
+Requires-Dist: llvmlite==0.44.0
+Requires-Dist: seaborn==0.13.2
+Requires-Dist: PyYAML==6.0.2

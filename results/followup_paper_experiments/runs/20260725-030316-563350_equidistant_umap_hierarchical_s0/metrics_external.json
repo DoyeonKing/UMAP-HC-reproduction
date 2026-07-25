@@ -1,0 +1,196 @@
+{
+  "operation_accuracy": null,
+  "prefix_aligned_diagnostic_accuracy": 0.6075619295958279,
+  "frequency_mapping_accuracy": 0.6075619295958279,
+  "best_permutation_accuracy": 0.6075619295958279,
+  "nmi": null,
+  "ari": null,
+  "compared_operations": 1534,
+  "predicted_operation_count": 1537,
+  "reference_operation_count": 1534,
+  "count_delta": 3,
+  "reference_semantics": "metadata/D unpacked with bitorder=big; every private-key bit emits S; bit=1 additionally emits M; bit/byte order and scan direction must be provenance-confirmed before position-wise metrics are formal",
+  "reference_start_assumption": "trace_role=for_paper_continuous; drop_leading_operations=2; prepend_msb_one=False; no offset/shift search; prefix comparison starts at predicted operation index 0",
+  "index_alignment_valid": false,
+  "paper_comparable": false,
+  "predicted_operations": 1537,
+  "true_operations": 1534,
+  "length_delta_predicted_minus_true": 3,
+  "label_access_stage": "post-hoc explicit evaluation after prediction manifest verification",
+  "prediction_manifest_check": {
+    "manifest_present": true,
+    "verified": true,
+    "mismatches": []
+  },
+  "evaluation_config_path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-030316-563350_equidistant_umap_hierarchical_s0\\config.yaml",
+  "trace_dataset": "/traces/FPGA_RSA_noDelay_for_paper",
+  "trace_role": "for_paper_continuous",
+  "same_dataset_as_umaphc_paper": false,
+  "method_transfer_experiment": true,
+  "trace_reference_count_confirmed": true,
+  "trace_reference_count_match": false,
+  "operation_index_alignment_confirmed": false,
+  "reference_bit_order_confirmed": false,
+  "reference_generation": {
+    "byte_order": "unresolved_by_provenance",
+    "bit_order_within_byte": "unresolved_by_provenance",
+    "exponent_scan_direction": "unresolved_by_provenance",
+    "include_leading_bit": true,
+    "operation_rule_source": "full count uses RSA square-and-multiply rule; position-wise labels require confirmed byte order, bit order, scan direction, and current-H5 provenance.",
+    "byte_order_confirmed": false,
+    "bit_order_confirmed": false,
+    "exponent_scan_direction_confirmed": false
+  },
+  "trace_reference": {
+    "leading_operations_removed": 2,
+    "reference_operation_count": 1534,
+    "reference_operation_count_confirmed": true,
+    "provenance": "SPA-GPT current GitHub README and official bug-fix commit f20744784be8a903cb185cade0bf35bd6b572e6b state FPGA noDelay for_paper removes the first two operations from the original 1536-operation trace.",
+    "posthoc_only": true
+  },
+  "strict_recovery": {
+    "mode": "strict",
+    "recovered_key_bits": "0101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101010101010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "recovered_key_hex": "0x555555400000000000000000000002aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa800000000000000000000005555555555555555555555555555555555555555400000000000000000000002aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa8000000000000000000000055550000000000000000000000000000000000",
+    "recovered_key_length": 1024,
+    "consumed_operations": 1287,
+    "unconsumed_operations": 250,
+    "syntax_valid": false,
+    "invalid_positions": [
+      0
+    ],
+    "edit_distance": 251,
+    "insertions": 251,
+    "deletions": 0,
+    "substitutions": 0,
+    "uncertain_positions": []
+  },
+  "robust_recovery": {
+    "mode": "robust_viterbi",
+    "recovered_key_bits": "0101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101010101010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "recovered_key_hex": "0x555555400000000000000000000002aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa800000000000000000000005555555555555555555555555555555555555555400000000000000000000002aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa8000000000000000000000055550000000000000000000000000000000000",
+    "recovered_key_length": 1024,
+    "consumed_operations": 1287,
+    "unconsumed_operations": 250,
+    "syntax_valid": false,
+    "invalid_positions": [],
+    "edit_distance": 251,
+    "insertions": 251,
+    "deletions": 0,
+    "substitutions": 0,
+    "uncertain_positions": [
+      0
+    ]
+  },
+  "strict_key_eval": {
+    "recovered_key_length": null,
+    "true_key_length": null,
+    "compared_bits": null,
+    "bit_accuracy_prefix_aligned": null,
+    "complete_key_exact": null,
+    "first_error_bit": null,
+    "correct_prefix_length": null,
+    "length_delta_recovered_minus_true": null
+  },
+  "robust_key_eval": {
+    "recovered_key_length": null,
+    "true_key_length": null,
+    "compared_bits": null,
+    "bit_accuracy_prefix_aligned": null,
+    "complete_key_exact": null,
+    "first_error_bit": null,
+    "correct_prefix_length": null,
+    "length_delta_recovered_minus_true": null
+  },
+  "strict_trace_bit_accuracy": null,
+  "missing_leading_bits": null,
+  "recovered_bit_count": null,
+  "true_bit_count": null,
+  "compared_bits": null,
+  "key_bit_accuracy_prefix": null,
+  "operation_grammar_valid": false,
+  "complete_key_exact": null,
+  "oracle_posthoc": {
+    "mapping": {
+      "0": "S",
+      "1": "M"
+    },
+    "score": {
+      "operation_accuracy": 0.6075619295958279
+    },
+    "external": {
+      "operation_accuracy": null,
+      "prefix_aligned_diagnostic_accuracy": 0.6075619295958279,
+      "frequency_mapping_accuracy": 0.6075619295958279,
+      "best_permutation_accuracy": 0.6075619295958279,
+      "nmi": null,
+      "ari": null,
+      "compared_operations": 1534,
+      "predicted_operation_count": 1537,
+      "reference_operation_count": 1534,
+      "count_delta": 3,
+      "reference_semantics": "metadata/D unpacked with bitorder=big; every private-key bit emits S; bit=1 additionally emits M; bit/byte order and scan direction must be provenance-confirmed before position-wise metrics are formal",
+      "reference_start_assumption": "trace_role=for_paper_continuous; drop_leading_operations=2; prepend_msb_one=False; no offset/shift search; prefix comparison starts at predicted operation index 0",
+      "index_alignment_valid": false,
+      "paper_comparable": false,
+      "predicted_operations": 1537,
+      "true_operations": 1534,
+      "length_delta_predicted_minus_true": 3
+    },
+    "strict": {
+      "mode": "strict",
+      "recovered_key_bits": "0101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101010101010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "recovered_key_hex": "0x555555400000000000000000000002aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa800000000000000000000005555555555555555555555555555555555555555400000000000000000000002aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa8000000000000000000000055550000000000000000000000000000000000",
+      "recovered_key_length": 1024,
+      "consumed_operations": 1287,
+      "unconsumed_operations": 250,
+      "syntax_valid": false,
+      "invalid_positions": [
+        0
+      ],
+      "edit_distance": 251,
+      "insertions": 251,
+      "deletions": 0,
+      "substitutions": 0,
+      "uncertain_positions": []
+    },
+    "robust": {
+      "mode": "robust_viterbi",
+      "recovered_key_bits": "0101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101010101010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "recovered_key_hex": "0x555555400000000000000000000002aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa800000000000000000000005555555555555555555555555555555555555555400000000000000000000002aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa8000000000000000000000055550000000000000000000000000000000000",
+      "recovered_key_length": 1024,
+      "consumed_operations": 1287,
+      "unconsumed_operations": 250,
+      "syntax_valid": false,
+      "invalid_positions": [],
+      "edit_distance": 251,
+      "insertions": 251,
+      "deletions": 0,
+      "substitutions": 0,
+      "uncertain_positions": [
+        0
+      ]
+    },
+    "strict_key_eval": {
+      "recovered_key_length": 1024,
+      "true_key_length": 1024,
+      "compared_bits": 1024,
+      "bit_accuracy_prefix_aligned": 0.501953125,
+      "complete_key_exact": false,
+      "first_error_bit": 0,
+      "correct_prefix_length": 0,
+      "length_delta_recovered_minus_true": 0
+    },
+    "robust_key_eval": {
+      "recovered_key_length": 1024,
+      "true_key_length": 1024,
+      "compared_bits": 1024,
+      "bit_accuracy_prefix_aligned": 0.501953125,
+      "complete_key_exact": false,
+      "first_error_bit": 0,
+      "correct_prefix_length": 0,
+      "length_delta_recovered_minus_true": 0
+    },
+    "reads_private_key": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "2026-07-25T14:15:55.975549+00:00",
+  "files": {
+    "operation_confidence.csv": {
+      "sha256": "2f2d2ade0d3317ba5bc549a8c972e9fc39987a443727baba3c957415872fe6bc",
+      "size_bytes": 197535
+    },
+    "operation_soft_scores.npy": {
+      "sha256": "20a1a5f63a034f139718022804635d3e8a1f64570fd7c36a9a5fca9dca058e1e",
+      "size_bytes": 24720
+    },
+    "recovery_config.json": {
+      "sha256": "2f5dcee166cbe07aa360d8a957d39e3d786f4a997adf8acfebd1b90757b368e2",
+      "size_bytes": 505
+    },
+    "recovery_summary.json": {
+      "sha256": "fc6fad0566049a35ddb8c8d91658faecb445ba1cff480defaf0168872f09044f",
+      "size_bytes": 346
+    },
+    "soft_score_metadata.json": {
+      "sha256": "653b8b52a125a38a4b544ec82f530de1471945d76330882a60c44c620b8856aa",
+      "size_bytes": 630
+    },
+    "top1_alignment.csv": {
+      "sha256": "292565aba7de33c4ce08b918a29000951616fafa8e6df3e4c053664067a5cfbe",
+      "size_bytes": 17894
+    },
+    "topk_candidates.csv": {
+      "sha256": "573f4ad1d5e0637d62d30c6e13b574fbcd085b9bccfdaa965d89a5b882c2161a",
+      "size_bytes": 1359819
+    },
+    "topk_candidates.jsonl": {
+      "sha256": "e6d5e0cb18902d3a66afc8d20a552e97bd775e047f73aafbb79dcde9527d1a38",
+      "size_bytes": 1855727
+    }
+  },
+  "stage": "topk_candidate_manifest_before_D_evaluation"
+}

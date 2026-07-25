@@ -1,0 +1,58 @@
+{
+  "created_at_utc": "2026-07-25T14:41:04.887902+00:00",
+  "diagnostic_only": true,
+  "insertion_indices": [
+    1521,
+    1523,
+    1530
+  ],
+  "private_key_values_read": true,
+  "results": [
+    {
+      "ablation": "A_reference_operations_to_strict",
+      "bit_accuracy": 1.0,
+      "complete_key_exact": true,
+      "decoded_bit_count": 1024,
+      "diagnostic_only": true,
+      "first_invalid_operation": null,
+      "first_wrong_bit": null,
+      "operation_count": 1534,
+      "syntax_valid": true
+    },
+    {
+      "ablation": "B_remove_3_predicted_insertions_only",
+      "bit_accuracy": 0.5307150050352467,
+      "complete_key_exact": false,
+      "decoded_bit_count": 993,
+      "diagnostic_only": true,
+      "first_invalid_operation": 71,
+      "first_wrong_bit": 47,
+      "operation_count": 1534,
+      "syntax_valid": false
+    },
+    {
+      "ablation": "C_fix_33_substitutions_only",
+      "bit_accuracy": 0.99609375,
+      "complete_key_exact": false,
+      "decoded_bit_count": 1025,
+      "diagnostic_only": true,
+      "first_invalid_operation": null,
+      "first_wrong_bit": 1014,
+      "operation_count": 1537,
+      "syntax_valid": true
+    },
+    {
+      "ablation": "D_remove_insertions_and_fix_substitutions",
+      "bit_accuracy": 1.0,
+      "complete_key_exact": true,
+      "decoded_bit_count": 1024,
+      "diagnostic_only": true,
+      "first_invalid_operation": null,
+      "first_wrong_bit": null,
+      "operation_count": 1534,
+      "syntax_valid": true
+    }
+  ],
+  "stage": "posthoc_oracle_ablation",
+  "substitution_count": 33
+}

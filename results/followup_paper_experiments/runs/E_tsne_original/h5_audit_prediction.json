@@ -1,0 +1,100 @@
+{
+  "path": "D:\\Desktop\\资料准备\\04_院校信息类\\02_北邮网安-孙绍飞\\SPA-GPT-reproduction\\data\\3-FPGA_noDelay_RSA.h5",
+  "size_bytes": 46992768,
+  "sha256": "c9f06e95e4b4eb38a26861f7bad6893ae7da0193074eae23da2daa32a2b0da54",
+  "file_attrs": {},
+  "objects": [
+    {
+      "path": "/metadata",
+      "kind": "group",
+      "attrs": {}
+    },
+    {
+      "path": "/metadata/D",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        128
+      ],
+      "dtype": "int32",
+      "size": 128
+    },
+    {
+      "path": "/metadata/E",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [],
+      "dtype": "int32",
+      "size": 1
+    },
+    {
+      "path": "/metadata/N",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        128
+      ],
+      "dtype": "int32",
+      "size": 128
+    },
+    {
+      "path": "/metadata/R",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [],
+      "dtype": "object",
+      "size": 1
+    },
+    {
+      "path": "/metadata/ciphertext",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        128
+      ],
+      "dtype": "int32",
+      "size": 128
+    },
+    {
+      "path": "/metadata/sampleRate(Mps)",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [],
+      "dtype": "int32",
+      "size": 1
+    },
+    {
+      "path": "/traces",
+      "kind": "group",
+      "attrs": {}
+    },
+    {
+      "path": "/traces/FPGA_RSA_noDelay_for_paper",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        3259392,
+        1
+      ],
+      "dtype": "float64",
+      "size": 3259392
+    },
+    {
+      "path": "/traces/FPGA_RSA_noDelay_original",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        2613120,
+        1
+      ],
+      "dtype": "float64",
+      "size": 2613120
+    }
+  ],
+  "prediction_stage": true,
+  "d_value_read": false,
+  "trace_dataset": "/traces/FPGA_RSA_noDelay_original",
+  "processing_mode": "continuous_trace",
+  "fixed_reshape": false,
+  "transpose": false
+}

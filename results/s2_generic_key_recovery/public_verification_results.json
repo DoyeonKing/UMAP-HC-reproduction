@@ -1,0 +1,59 @@
+{
+  "candidate_count": 8,
+  "created_at_utc": "2026-07-25T12:33:37.661145+00:00",
+  "private_key_values_read": false,
+  "public_verification_usable": false,
+  "publicly_passed_candidate_count": 0,
+  "publicly_verified_candidate_count": 8,
+  "results": [
+    {
+      "public_valid": false,
+      "rank": 0,
+      "reason": "public verification disabled because reference D failed public-field audit",
+      "soft_cost": 7.975067969747542
+    },
+    {
+      "public_valid": false,
+      "rank": 1,
+      "reason": "public verification disabled because reference D failed public-field audit",
+      "soft_cost": 7.975067969747542
+    },
+    {
+      "public_valid": false,
+      "rank": 2,
+      "reason": "public verification disabled because reference D failed public-field audit",
+      "soft_cost": 7.975067969747543
+    },
+    {
+      "public_valid": false,
+      "rank": 3,
+      "reason": "public verification disabled because reference D failed public-field audit",
+      "soft_cost": 7.975067969747543
+    },
+    {
+      "public_valid": false,
+      "rank": 4,
+      "reason": "public verification disabled because reference D failed public-field audit",
+      "soft_cost": 7.97569611045106
+    },
+    {
+      "public_valid": false,
+      "rank": 5,
+      "reason": "public verification disabled because reference D failed public-field audit",
+      "soft_cost": 7.97569611045106
+    },
+    {
+      "public_valid": false,
+      "rank": 6,
+      "reason": "public verification disabled because reference D failed public-field audit",
+      "soft_cost": 7.975696110451061
+    },
+    {
+      "public_valid": false,
+      "rank": 7,
+      "reason": "public verification disabled because reference D failed public-field audit",
+      "soft_cost": 7.975696110451061
+    }
+  ],
+  "stage": "public_verification_results"
+}

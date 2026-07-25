@@ -1,0 +1,169 @@
+{
+  "source": "D:\\Desktop\\资料准备\\04_院校信息类\\02_北邮网安-孙绍飞\\SPA-GPT-reproduction\\data\\3-FPGA_noDelay_RSA.h5",
+  "size_bytes": 46992768,
+  "sha256": "c9f06e95e4b4eb38a26861f7bad6893ae7da0193074eae23da2daa32a2b0da54",
+  "python": "3.11.10 | packaged by conda-forge | (main, Oct 16 2024, 01:17:14) [MSC v.1941 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "file_attrs": {},
+  "objects": [
+    {
+      "path": "/metadata",
+      "kind": "group",
+      "attrs": {}
+    },
+    {
+      "path": "/metadata/D",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        128
+      ],
+      "dtype": "int32",
+      "chunks": "None",
+      "compression": null,
+      "size": 128,
+      "finite": true,
+      "nan_count": null,
+      "inf_count": null,
+      "min": 240.0,
+      "max": 240.0,
+      "mean": 240.0,
+      "std": 0.0
+    },
+    {
+      "path": "/metadata/E",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [],
+      "dtype": "int32",
+      "chunks": "None",
+      "compression": null,
+      "size": 1,
+      "finite": true,
+      "nan_count": null,
+      "inf_count": null,
+      "min": 65537.0,
+      "max": 65537.0,
+      "mean": 65537.0,
+      "std": 0.0
+    },
+    {
+      "path": "/metadata/N",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        128
+      ],
+      "dtype": "int32",
+      "chunks": "None",
+      "compression": null,
+      "size": 128,
+      "finite": true,
+      "nan_count": null,
+      "inf_count": null,
+      "min": 0.0,
+      "max": 253.0,
+      "mean": 123.5078125,
+      "std": 76.54788085874647
+    },
+    {
+      "path": "/metadata/R",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [],
+      "dtype": "object",
+      "chunks": "None",
+      "compression": null,
+      "size": 1,
+      "finite": null,
+      "nan_count": null,
+      "inf_count": null,
+      "min": null,
+      "max": null,
+      "mean": null,
+      "std": null
+    },
+    {
+      "path": "/metadata/ciphertext",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        128
+      ],
+      "dtype": "int32",
+      "chunks": "None",
+      "compression": null,
+      "size": 128,
+      "finite": true,
+      "nan_count": null,
+      "inf_count": null,
+      "min": 0.0,
+      "max": 250.0,
+      "mean": 121.4921875,
+      "std": 73.79638330544962
+    },
+    {
+      "path": "/metadata/sampleRate(Mps)",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [],
+      "dtype": "int32",
+      "chunks": "None",
+      "compression": null,
+      "size": 1,
+      "finite": true,
+      "nan_count": null,
+      "inf_count": null,
+      "min": 12.0,
+      "max": 12.0,
+      "mean": 12.0,
+      "std": 0.0
+    },
+    {
+      "path": "/traces",
+      "kind": "group",
+      "attrs": {}
+    },
+    {
+      "path": "/traces/FPGA_RSA_noDelay_for_paper",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        3259392,
+        1
+      ],
+      "dtype": "float64",
+      "chunks": "None",
+      "compression": null,
+      "size": 3259392,
+      "finite": true,
+      "nan_count": 0,
+      "inf_count": 0,
+      "min": -53.1906,
+      "max": 48.9974,
+      "mean": -7.255356009157537,
+      "std": 21.97596255541929
+    },
+    {
+      "path": "/traces/FPGA_RSA_noDelay_original",
+      "kind": "dataset",
+      "attrs": {},
+      "shape": [
+        2613120,
+        1
+      ],
+      "dtype": "float64",
+      "chunks": "None",
+      "compression": null,
+      "size": 2613120,
+      "finite": true,
+      "nan_count": 0,
+      "inf_count": 0,
+      "min": -422.1518,
+      "max": 60.3008,
+      "mean": -8.365295676050087,
+      "std": 81.25184226020708
+    }
+  ],
+  "elapsed_sec": 0.20111632347106934
+}

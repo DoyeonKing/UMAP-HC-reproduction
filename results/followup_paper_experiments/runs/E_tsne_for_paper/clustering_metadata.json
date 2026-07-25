@@ -1,0 +1,6 @@
+{
+  "method": "hierarchical",
+  "linkage": "average",
+  "metric": "euclidean",
+  "n_clusters": 2
+}

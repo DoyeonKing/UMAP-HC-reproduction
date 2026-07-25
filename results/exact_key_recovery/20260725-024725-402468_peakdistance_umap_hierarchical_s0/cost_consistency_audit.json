@@ -1,0 +1,41 @@
+{
+  "all_compared_costs_same_scope": true,
+  "beam_returned_cost": 527.7362836539554,
+  "beam_returned_cost_gt_reachable_true_key_cost": true,
+  "created_at_utc": "2026-07-25T15:26:51.932280+00:00",
+  "diagnostic_only": true,
+  "exact_cost_le_beam_cost": true,
+  "exact_top1_cost": 504.99008545602044,
+  "operation_soft_scores_path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\key_recovery_extension\\20260725-024725-402468_peakdistance_umap_hierarchical_s0\\operation_soft_scores.npy",
+  "operation_soft_scores_sha256": "20a1a5f63a034f139718022804635d3e8a1f64570fd7c36a9a5fca9dca058e1e",
+  "private_key_values_read": true,
+  "reachable_true_key_cost": 509.8644577016008,
+  "same_expected_full_bits": true,
+  "same_insertion_deletion_substitution_weights": true,
+  "same_max_observed_per_bit": true,
+  "same_observation_consumption_rule": true,
+  "same_observed_trace_bits": true,
+  "same_operation_soft_scores": true,
+  "same_prefix_constraint": true,
+  "same_tail_consumption_rule": true,
+  "same_weight_keys": [
+    "max_observed_per_bit",
+    "extra_operation_penalty",
+    "extra_low_confidence_bonus",
+    "missing_operation_penalty",
+    "expected_full_bits",
+    "observed_trace_bits",
+    "prepend_removed_prefix"
+  ],
+  "source_true_key_path_summary": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\key_recovery_failure_diagnosis\\20260725-024725-402468_peakdistance_umap_hierarchical_s0\\true_key_constrained_path_summary.json",
+  "stage": "cost_consistency_audit",
+  "weights": {
+    "expected_full_bits": 1024,
+    "extra_low_confidence_bonus": 0.5,
+    "extra_operation_penalty": 1.25,
+    "max_observed_per_bit": 4,
+    "missing_operation_penalty": 1.75,
+    "observed_trace_bits": 1023,
+    "prepend_removed_prefix": "1"
+  }
+}

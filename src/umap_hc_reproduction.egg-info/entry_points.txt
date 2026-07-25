@@ -1,0 +1,2 @@
+[console_scripts]
+umaphc = umaphc.cli:main

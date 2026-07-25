@@ -1,0 +1,10 @@
+{
+  "best_top100_bit_accuracy": 0.8681640625,
+  "created_at_utc": "2026-07-25T15:26:51.950408+00:00",
+  "private_key_values_read": true,
+  "stage": "exact_topk_posthoc_evaluation",
+  "top100_hit": false,
+  "top10_hit": false,
+  "true_key_candidate_cost": null,
+  "true_key_rank": null
+}

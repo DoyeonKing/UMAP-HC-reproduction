@@ -1,0 +1,11 @@
+{
+  "experiment_id": "20260725-024624-659535_findpeaks_umap_hierarchical_s0",
+  "timestamp_utc": "2026-07-24T18:46:55.288455+00:00",
+  "config": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\configs\\fpga_no_delay_rsa.yaml",
+  "seed": 0,
+  "output_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-024624-659535_findpeaks_umap_hierarchical_s0",
+  "metrics": "{\"silhouette\": 0.5541279315948486, \"davies_bouldin\": 0.3933294634922524, \"calinski_harabasz\": 273.56836247727676, \"cluster_sizes\": [1494, 44], \"paper_mapping_robust_edit_distance\": 474, \"sm_mapping_policy\": \"larger cluster -> S; smaller cluster -> M\", \"label_access\": \"prediction stage did not read /metadata/D values\"}",
+  "status": "completed",
+  "duration_sec": 30.62209,
+  "notes": "followup variant: S1_findpeaks_for_paper"
+}

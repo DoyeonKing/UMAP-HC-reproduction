@@ -1,0 +1,11 @@
+{
+  "candidate_count": 1000,
+  "created_at_utc": "2026-07-25T14:15:55.974546+00:00",
+  "locked_run_files_read_only": true,
+  "private_key_values_read": false,
+  "stage": "soft_score_topk_recovery_summary",
+  "top1_deletion_count": 0,
+  "top1_insertion_count": 15,
+  "top1_substitution_count": 0,
+  "top1_total_cost": 527.7362836539554
+}

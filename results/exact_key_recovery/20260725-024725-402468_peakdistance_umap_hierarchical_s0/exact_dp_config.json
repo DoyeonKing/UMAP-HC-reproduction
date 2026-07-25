@@ -1,0 +1,15 @@
+{
+  "algorithm": "exact dynamic programming over decoded_bit_index and observed_operation_index",
+  "beam_pruning": false,
+  "created_at_utc": "2026-07-25T15:26:51.926260+00:00",
+  "expected_full_bits": 1024,
+  "extra_low_confidence_bonus": 0.5,
+  "extra_operation_penalty": 1.25,
+  "max_observed_per_bit": 4,
+  "missing_operation_penalty": 1.75,
+  "observed_trace_bits": 1023,
+  "prepend_removed_prefix": "1",
+  "private_key_values_read": false,
+  "ranking_rule": "total_cost, then lexicographic bits, no D",
+  "stage": "exact_dp_config"
+}

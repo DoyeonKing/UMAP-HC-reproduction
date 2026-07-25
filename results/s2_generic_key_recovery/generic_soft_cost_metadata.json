@@ -1,0 +1,8 @@
+{
+  "cost_source": "frozen S2 embedding.npy and cluster_labels.npy",
+  "created_at_utc": "2026-07-25T12:30:12.925356+00:00",
+  "normalization": "subtract per-point min cost, divide by median nonzero absolute S/M margin",
+  "private_key_values_read": false,
+  "semantic_mapping_policy": "smaller HC cluster maps to M; larger maps to S; no D labels used",
+  "stage": "generic_soft_cost_metadata"
+}

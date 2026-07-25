@@ -1,0 +1,102 @@
+[
+  {
+    "item": "original full trace",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\figures\\original_trace_full.png",
+    "exists": true
+  },
+  {
+    "item": "for_paper full trace",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\figures\\for_paper_trace_full.png",
+    "exists": true
+  },
+  {
+    "item": "rough smoothed/candidate peak overlay",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\rough_peak_overlay.png",
+    "exists": true
+  },
+  {
+    "item": "candidate peak overlay",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\rough_peak_overlay.png",
+    "exists": true
+  },
+  {
+    "item": "local fine segmentation windows",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\fine_window_00_peak_215.png",
+    "exists": true
+  },
+  {
+    "item": "gradient and boundary localization",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\fine_window_01_peak_488855.png",
+    "exists": true
+  },
+  {
+    "item": "final segmentation boundary overlay",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\segmentation.png",
+    "exists": true
+  },
+  {
+    "item": "segment length distribution",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\segment_lengths.png",
+    "exists": true
+  },
+  {
+    "item": "operation waveform overlay",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\segment_waveform_overlay_by_recovered_operation.png",
+    "exists": true
+  },
+  {
+    "item": "PCA result",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-202314-625554_equidistant_pca_kmeans_s0\\embedding_clusters.png",
+    "exists": true
+  },
+  {
+    "item": "t-SNE result",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-202755-933720_paper_sliding_tsne_hierarchical_s0\\embedding_clusters.png",
+    "exists": true
+  },
+  {
+    "item": "UMAP result",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\embedding_clusters.png",
+    "exists": true
+  },
+  {
+    "item": "HC dendrogram",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\dendrogram.png",
+    "exists": true
+  },
+  {
+    "item": "UMAP + HC clusters",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\embedding_clusters.png",
+    "exists": true
+  },
+  {
+    "item": "post-hoc true-label embedding",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\embedding_posthoc_true_operations.png",
+    "exists": true
+  },
+  {
+    "item": "raw recovered S/M sequence",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\operation_sequence_grammar.png",
+    "exists": true
+  },
+  {
+    "item": "oracle/post-hoc S/M sequence",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\operation_sequence_oracle_posthoc.png",
+    "exists": true
+  },
+  {
+    "item": "recovered key bit correctness",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\\recovered_key_robust_bit_correctness.png",
+    "exists": true
+  },
+  {
+    "item": "baseline metric comparison",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\figures\\all_baseline_operation_accuracy.png",
+    "exists": true
+  },
+  {
+    "item": "multi-seed stability",
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\figures\\umap_seed_stability_operation_accuracy.png",
+    "exists": true
+  }
+]

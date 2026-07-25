@@ -1,0 +1,18 @@
+{
+  "method": "umap",
+  "n_neighbors": 200,
+  "n_components": 2,
+  "metric": "euclidean",
+  "init": "spectral",
+  "random_state": 0,
+  "random_state_note": "reproducibility stability setting; not a paper-reported parameter",
+  "library_defaults": "UMAP parameters not explicitly listed here use umap-learn defaults",
+  "input_matrix_shape": [
+    1537,
+    2430
+  ],
+  "embedding_shape": [
+    1537,
+    2
+  ]
+}

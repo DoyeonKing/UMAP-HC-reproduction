@@ -1,0 +1,11 @@
+{
+  "cost_gap_at_pruning": 1.5219445453324454,
+  "created_at_utc": "2026-07-25T14:42:32.775300+00:00",
+  "diagnostic_only": true,
+  "first_true_prefix_pruned_bit": 384,
+  "private_key_values_read": true,
+  "rank_before_pruning": 1271,
+  "stage": "beam_pruning_audit",
+  "top_k": 1000,
+  "true_prefix_survived_all_bits": false
+}

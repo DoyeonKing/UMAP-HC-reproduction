@@ -1,0 +1,11 @@
+{
+  "requested_count": 1537,
+  "returned_count": 1537,
+  "trace_role": "for_paper_continuous",
+  "detected_operation_count": 1537,
+  "reference_operation_count_read_during_prediction": false,
+  "detected_minus_reference": null,
+  "length_min": 2120,
+  "length_max": 2121,
+  "length_median": 2121.0
+}

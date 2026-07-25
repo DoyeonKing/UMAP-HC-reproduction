@@ -1,0 +1,25 @@
+{
+  "date": "2026-07-23",
+  "project_root": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction",
+  "checks": {
+    "pip_check": "passed: No broken requirements found.",
+    "compileall": "passed: src tests scripts",
+    "pytest": "passed: 13 tests"
+  },
+  "default_pipeline_rerun": {
+    "command": ".\\.venv\\Scripts\\umaphc.exe --config configs\\fpga_no_delay_rsa.yaml run --seed 0",
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-193722-251938_paper_sliding_umap_hierarchical_s0",
+    "status": "completed"
+  },
+  "post_hoc_evaluation": {
+    "operation_accuracy": 0.7327249022164276,
+    "nmi": 0.18450075419077397,
+    "ari": 0.2160733421065698,
+    "compared_operations": 1534,
+    "key_bit_accuracy_prefix": 0.5050251256281407,
+    "operation_grammar_valid": false,
+    "complete_key_exact": false
+  },
+  "final_grade": "C - method reimplementation",
+  "reason": "The UMAP-HC method chain is implemented and runnable, but the public materials do not provide the same RSA dataset, labels, official source code, seeds, or full segmentation parameters needed for strict reproduction of the paper's reported RSA numbers."
+}

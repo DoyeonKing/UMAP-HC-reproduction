@@ -1,0 +1,19 @@
+{
+  "brier_score": 0.08053772693651631,
+  "calibration_bins_path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\key_recovery_failure_diagnosis\\20260725-024725-402468_peakdistance_umap_hierarchical_s0\\soft_score_calibration_bins.csv",
+  "correct_operation_count": 1501,
+  "created_at_utc": "2026-07-25T14:41:04.910982+00:00",
+  "diagnostic_only": true,
+  "labeled_operation_count": 1534,
+  "mean_confidence_correct_operations": 0.7296073540959197,
+  "mean_confidence_wrong_operations": 0.6080534595107179,
+  "nll": 0.3296379039128332,
+  "private_key_values_read": true,
+  "roc_auc": 0.9988598822005803,
+  "stage": "soft_score_calibration_audit",
+  "substitution_point_count": 33,
+  "substitution_points_path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\key_recovery_failure_diagnosis\\20260725-024725-402468_peakdistance_umap_hierarchical_s0\\substitution_soft_scores.csv",
+  "wrong_but_high_confidence_count": 0,
+  "wrong_but_high_confidence_threshold": 0.8,
+  "wrong_operation_count": 33
+}

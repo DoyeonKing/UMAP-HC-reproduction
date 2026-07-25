@@ -1,0 +1,3 @@
+﻿32308
+D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\logs\full-run-20260723-201529.out.log
+D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\logs\full-run-20260723-201529.err.log

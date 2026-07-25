@@ -1,0 +1,12 @@
+{
+  "algorithm": "A* k-shortest path over exact DP DAG with exact reverse-DP costs; not global beam search",
+  "candidate_count": 100,
+  "created_at_utc": "2026-07-25T15:26:51.923752+00:00",
+  "heap_popped": 38609,
+  "heap_pushed": 383891,
+  "private_key_values_read": false,
+  "reverse_dp_seconds": 229.23624119999295,
+  "runtime_seconds": 236.2914291999914,
+  "stage": "exact_topk_summary",
+  "top_k_requested": 100
+}

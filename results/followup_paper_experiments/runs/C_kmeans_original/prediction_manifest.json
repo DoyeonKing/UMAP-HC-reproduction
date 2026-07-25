@@ -1,0 +1,63 @@
+{
+  "stage": "prediction",
+  "locked_rerun_name": "followup label-isolated variant",
+  "label_access": "no /metadata/D values read during prediction",
+  "files": {
+    "h5_audit_prediction.json": {
+      "sha256": "d9a71ae4f5059daf2b967166aea79ed80a8817287f91b4dbde830493c5501cdf",
+      "size_bytes": 2018
+    },
+    "config.yaml": {
+      "sha256": "4e81e2a88c626f25c130155a016fff5fc909cda794e6fbbcfc535203c23e1d7c",
+      "size_bytes": 3632
+    },
+    "trace_shape.npy": {
+      "sha256": "280a5ad512f7d64c189fd633e8d07eb8cb868b19682987217110b14eeaad6a29",
+      "size_bytes": 136
+    },
+    "boundaries.npy": {
+      "sha256": "827b666038ba234d1f9061dab65120fcd552dde65f2f8351e34e387647b49c06",
+      "size_bytes": 12440
+    },
+    "rough_positions.npy": {
+      "sha256": "df4b196a35e50bcb7545e8d756917e88570c7f5c0f90cad6d4b27adc44405164",
+      "size_bytes": 12432
+    },
+    "segments.npy": {
+      "sha256": "5296672eae1959e2a7907a7095d83aaf8e764445cb96718b30a6d75deef5f897",
+      "size_bytes": 29000656
+    },
+    "feature_metadata.json": {
+      "sha256": "767f1639e56f4efd24492d84d21b8f038e57c6996d2383a34f928b3da3717557",
+      "size_bytes": 235
+    },
+    "embedding.npy": {
+      "sha256": "7d7a235c7adaa018697ddfa290ad08b392d8c4812a9d45784fa598ed87fcbfcd",
+      "size_bytes": 12432
+    },
+    "embedding_metadata.json": {
+      "sha256": "5b799f43200f732c146005e5cf5e26d4787b397c03d8932d028f55dfc4159508",
+      "size_bytes": 411
+    },
+    "cluster_labels.npy": {
+      "sha256": "9a23eb6e36e8923cacbf07d1aea6a92c7683978adf878f28c7d383a4d383a647",
+      "size_bytes": 6280
+    },
+    "predicted_operations.npy": {
+      "sha256": "d5811bb8259bc1fee712ca708fd45e19faba1e03c2ac773fca697e4b9e2eaf38",
+      "size_bytes": 1666
+    },
+    "recovered_key_minority_strict.json": {
+      "sha256": "11deb477427547820de8269ad785c71e1b3461688447353ad626852008a778e6",
+      "size_bytes": 4270
+    },
+    "recovered_key_minority_robust.json": {
+      "sha256": "9a3de837b57c7288939e107a465c7fca182cb30d0aa16cf1f713b8bab2065b83",
+      "size_bytes": 3461
+    },
+    "metrics_internal.json": {
+      "sha256": "0c4c1a02fbc606e2328bbdc55a4adc5a86b5b15d43771fc79ab37ad0602683c8",
+      "size_bytes": 302
+    }
+  }
+}

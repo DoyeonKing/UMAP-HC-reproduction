@@ -1,0 +1,37 @@
+{
+  "date": "2026-07-23",
+  "project_root": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction",
+  "command_executed": ".\\.venv\\Scripts\\umaphc.exe --config configs\\fpga_no_delay_rsa.yaml run-all --evaluate --baselines --diagnostics",
+  "summary_csv": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\run_all_20260723-204038_summary.csv",
+  "run_log": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\logs\\run-all-20260723-204038.out.log",
+  "diagnostics": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\diagnostic\\20260723-204037\\oracle_diagnostics.csv",
+  "visualization_manifest": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\figures\\visualization_manifest.csv",
+  "extra_ablation_summary": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\extra_ablation_20260723_summary.csv",
+  "checks": {
+    "pip_check": "passed",
+    "compileall": "passed",
+    "pytest": "19 passed",
+    "run_count": 13,
+    "main_multiseed_runs": 5,
+    "baseline_ablation_runs": 8,
+    "runs_with_1024_bit_robust_key_output": 13,
+    "visualization_items": 20,
+    "visualization_missing": 0,
+    "complete_key_exact_matches": 0
+  },
+  "extra_ablations": {
+    "linkage_variants": ["single", "complete", "average", "ward"],
+    "segment_representations": ["paper_append_next", "zero_pad", "center_crop", "resample"],
+    "expected_failed_representation": "crop target 2122 fails because some segments are shorter than 2122"
+  },
+  "representative_run": {
+    "path": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\runs\\20260723-201532-131296_paper_sliding_umap_hierarchical_s0",
+    "segments": 1534,
+    "umap_input_shape": [1534, 2122],
+    "umap_output_shape": [1534, 2],
+    "hc_clusters": 2,
+    "robust_recovered_key_bits": 1024,
+    "robust_posthoc_bit_accuracy": 0.51953125,
+    "complete_key_exact": false
+  }
+}

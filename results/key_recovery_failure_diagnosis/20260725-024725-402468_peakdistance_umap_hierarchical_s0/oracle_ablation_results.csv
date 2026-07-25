@@ -1,0 +1,5 @@
+ablation,diagnostic_only,operation_count,decoded_bit_count,bit_accuracy,complete_key_exact,first_wrong_bit,syntax_valid,first_invalid_operation
+A_reference_operations_to_strict,True,1534,1024,1.0,True,,True,
+B_remove_3_predicted_insertions_only,True,1534,993,0.5307150050352467,False,47,False,71
+C_fix_33_substitutions_only,True,1537,1025,0.99609375,False,1014,True,
+D_remove_insertions_and_fix_substitutions,True,1534,1024,1.0,True,,True,

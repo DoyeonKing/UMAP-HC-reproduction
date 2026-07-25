@@ -1,0 +1,62 @@
+{
+  "created_at_utc": "2026-07-25T09:49:49.739632+00:00",
+  "files": {
+    "blind_recovered_candidates.json": {
+      "sha256": "646f19243e1b113d1daee36cf6c62d396eb283f1239915c66301fa2210853b78",
+      "size_bytes": 16466
+    },
+    "blind_recovered_key.json": {
+      "sha256": "0206826f4fad0e8999a09acf4139e6342d24150a1551510c8212f3d16d2c5f30",
+      "size_bytes": 4722
+    },
+    "repaired_operations.npy": {
+      "sha256": "c9034d9a267746ff541405694ac99f2b3e1ca9c2b785227ebb9ef77953130c38",
+      "size_bytes": 1662
+    },
+    "repaired_operations_topk.npy": {
+      "sha256": "befa1bf20bbf995894ca74d9f1a16ef7a6888a69a25b343b7e11c3703f080292",
+      "size_bytes": 12400
+    },
+    "selected_recovered_key.json": {
+      "sha256": "97e274376c1b2c225805d1ff1233c948fdf1f09ee5397e42cb352bbc88fa8ae9",
+      "size_bytes": 3704
+    },
+    "sequence_corrections.csv": {
+      "sha256": "1af176a9399092037ed8768572d53fb4f36269ec67e77424ad89ede866d8279a",
+      "size_bytes": 81188
+    },
+    "soft_operation_costs.npy": {
+      "sha256": "e277bc0d432777c75531e191e5d5f2b2d34604b2d2522c2872116eb0bdd8db23",
+      "size_bytes": 24720
+    },
+    "soft_operation_scores.csv": {
+      "sha256": "5d32c124de6f5c2919bb296f141217432ccfd6acdbf91870a292d402b2fbdec8",
+      "size_bytes": 90024
+    }
+  },
+  "private_key_values_read_before_manifest": false,
+  "source_run": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-024725-402468_peakdistance_umap_hierarchical_s0",
+  "source_run_hashes": {
+    "boundaries.npy": {
+      "sha256": "7e509ce4d0a728d1a16aef36d3254dcb0167675fe049702ea95e0701f6e11066",
+      "size_bytes": 12432
+    },
+    "cluster_labels.npy": {
+      "sha256": "fe735b91321e658c659ebc6527700571307e4a2843fa10d94b78f9f46ca1d068",
+      "size_bytes": 12424
+    },
+    "embedding.npy": {
+      "sha256": "b8f30a731021ca8b6514c6627b00e4cc3f08578b09691bed7e560456a39f4aad",
+      "size_bytes": 12424
+    },
+    "predicted_operations.npy": {
+      "sha256": "b74fe8f4245ea5f79e97f9ed6cfe192ed5dd7b8e655cd3dfbb4f622d94ec3d8a",
+      "size_bytes": 1665
+    },
+    "prediction_manifest.json": {
+      "sha256": "9feeec8e1e2f7a134f6423fd569772348d3943a438127392be5afdf33e1f2aad",
+      "size_bytes": 2806
+    }
+  },
+  "stage": "candidate_frozen_before_private_key_evaluation"
+}

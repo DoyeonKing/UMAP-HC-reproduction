@@ -1,0 +1,11 @@
+{
+  "method": "tsne",
+  "input_matrix_shape": [
+    1538,
+    2357
+  ],
+  "embedding_shape": [
+    1538,
+    2
+  ]
+}

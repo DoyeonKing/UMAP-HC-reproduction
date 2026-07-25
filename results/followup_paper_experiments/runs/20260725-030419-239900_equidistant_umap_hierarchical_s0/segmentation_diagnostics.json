@@ -1,0 +1,11 @@
+{
+  "requested_count": 1538,
+  "returned_count": 1538,
+  "trace_role": "original",
+  "detected_operation_count": 1538,
+  "reference_operation_count_read_during_prediction": false,
+  "detected_minus_reference": null,
+  "length_min": 1699,
+  "length_max": 1700,
+  "length_median": 1699.0
+}

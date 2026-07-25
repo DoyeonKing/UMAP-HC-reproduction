@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-07-25T15:26:51.927260+00:00",
+  "deletion_count": 0,
+  "exact_top1_cost": 504.99008545602044,
+  "insertion_count": 0,
+  "max_layer_state_count": 1538,
+  "private_key_values_read": false,
+  "runtime_seconds": 215.3048337000073,
+  "stage": "exact_dp_summary",
+  "substitution_count": 30,
+  "total_state_count": 1278847,
+  "total_transition_count": 12760318
+}

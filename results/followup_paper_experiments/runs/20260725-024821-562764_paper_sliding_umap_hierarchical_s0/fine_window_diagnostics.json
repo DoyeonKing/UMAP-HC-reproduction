@@ -1,0 +1,44 @@
+[
+  {
+    "sampled_boundary_index": 0,
+    "rough_peak": 136,
+    "beta_previous": 136,
+    "alpha_current": 136,
+    "midpoint_boundary": 136
+  },
+  {
+    "sampled_boundary_index": 307,
+    "rough_peak": 488779,
+    "beta_previous": 488388,
+    "alpha_current": 488779,
+    "midpoint_boundary": 488584
+  },
+  {
+    "sampled_boundary_index": 614,
+    "rough_peak": 977417,
+    "beta_previous": 976694,
+    "alpha_current": 977417,
+    "midpoint_boundary": 977056
+  },
+  {
+    "sampled_boundary_index": 921,
+    "rough_peak": 1466185,
+    "beta_previous": 1466185,
+    "alpha_current": 1466541,
+    "midpoint_boundary": 1466363
+  },
+  {
+    "sampled_boundary_index": 1228,
+    "rough_peak": 1954697,
+    "beta_previous": 1954141,
+    "alpha_current": 1954697,
+    "midpoint_boundary": 1954419
+  },
+  {
+    "sampled_boundary_index": 1536,
+    "rough_peak": 2445020,
+    "beta_previous": 2444440,
+    "alpha_current": 2445784,
+    "midpoint_boundary": 2445112
+  }
+]

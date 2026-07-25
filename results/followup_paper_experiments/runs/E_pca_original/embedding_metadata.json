@@ -1,0 +1,15 @@
+{
+  "method": "pca",
+  "explained_variance_ratio": [
+    0.27469789139911127,
+    0.18179021748581045
+  ],
+  "input_matrix_shape": [
+    1538,
+    2357
+  ],
+  "embedding_shape": [
+    1538,
+    2
+  ]
+}

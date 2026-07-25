@@ -1,0 +1,109 @@
+project:
+  root: D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction
+  results_dir: D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\followup_paper_experiments\runs
+  checkpoints_dir: D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\checkpoints
+data:
+  h5_path: D:\Desktop\资料准备\04_院校信息类\02_北邮网安-孙绍飞\SPA-GPT-reproduction\data\3-FPGA_noDelay_RSA.h5
+  trace_dataset: /traces/FPGA_RSA_noDelay_original
+  original_dataset: /traces/FPGA_RSA_noDelay_original
+  private_key_dataset: /metadata/D
+  trace_role: original
+full_reference:
+  key_bits: 1024
+  operation_count: 1536
+  prepend_msb_one: false
+  evidence: 'Post-hoc only: /metadata/D is 128 bytes. If read as 0xF0 repeated and
+    every bit emits S plus bit=1 emits M, the full theoretical sequence has 1024 S
+    and 512 M.'
+trace_reference:
+  for_paper:
+    leading_operations_removed: 2
+    reference_operation_count: 1534
+    reference_operation_count_confirmed: true
+    provenance: SPA-GPT current GitHub README and official bug-fix commit f20744784be8a903cb185cade0bf35bd6b572e6b
+      state FPGA noDelay for_paper removes the first two operations from the original
+      1536-operation trace.
+    posthoc_only: true
+  original:
+    leading_operations_removed: 0
+    reference_operation_count: 1536
+    reference_operation_count_confirmed: true
+    provenance: SPA-GPT current GitHub README and official bug-fix commit f20744784be8a903cb185cade0bf35bd6b572e6b.
+    posthoc_only: true
+  historical_version_conflict:
+    iacr_archive_counts: 1531/1529
+    policy: recorded as historical version conflict; current locked experiment uses
+      the README plus bug-fix commit 1536/1534 statement only for post-hoc trace-specific
+      evaluation.
+reference_generation:
+  byte_order: unresolved_by_provenance
+  bit_order_within_byte: unresolved_by_provenance
+  exponent_scan_direction: unresolved_by_provenance
+  include_leading_bit: true
+  operation_rule_source: full count uses RSA square-and-multiply rule; position-wise
+    labels require confirmed byte order, bit order, scan direction, and current-H5
+    provenance.
+  byte_order_confirmed: false
+  bit_order_confirmed: false
+  exponent_scan_direction_confirmed: false
+preprocess:
+  smoothing_window: 1
+  center: false
+  scale: false
+  note: Main baseline treats both H5 traces as continuous one-dimensional traces.
+    It does not reapply SPA-GPT low-pass filtering or delete leading operations during
+    prediction; only UMAP-HC sliding average is applied.
+segmentation:
+  method: findpeaks
+  expected_count: null
+  rough:
+    smoothing_window: 101
+    peak_distance: 1200
+    height: null
+    height_quantile: 0.85
+    prominence: null
+    polarity: absolute
+    selection: all_candidates
+  fine:
+    left_range: 796
+    right_range: 796
+    window_size: 120
+  alignment:
+    method: paper_append_next
+    target: 2357
+    max_target_length: null
+features:
+  standardize: none
+embedding:
+  method: umap
+  n_components: 2
+  n_neighbors: 200
+  metric: euclidean
+  init: spectral
+  random_state: 0
+  epochs: null
+clustering:
+  method: hierarchical
+  n_clusters: 2
+  linkage: average
+  metric: euclidean
+  random_state: 0
+evaluation:
+  enabled: false
+  key_byte_order: listed
+  square_label: 0
+  multiply_label: 1
+  drop_leading_operations: 0
+  reference_semantics_confirmed: false
+  label_policy: Only the explicit evaluate command may read /metadata/D.
+recovery:
+  expected_key_bits: 1024
+  prepend_msb_one: false
+  rsa_mode: left_to_right_square_multiply
+  robust_decoder: viterbi_edit_distance
+  max_observed_per_bit: 4
+runtime:
+  seeds:
+  - 0
+  n_jobs: 1
+  resume: true

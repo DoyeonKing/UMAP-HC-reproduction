@@ -1,0 +1,12 @@
+{
+  "silhouette": 0.40911510586738586,
+  "davies_bouldin": 1.1309246857221333,
+  "calinski_harabasz": 1045.4226348816103,
+  "cluster_sizes": [
+    562,
+    972
+  ],
+  "paper_mapping_robust_edit_distance": 178,
+  "sm_mapping_policy": "larger cluster -> S; smaller cluster -> M",
+  "label_access": "prediction stage did not read /metadata/D values"
+}

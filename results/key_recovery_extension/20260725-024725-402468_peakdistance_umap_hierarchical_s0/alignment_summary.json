@@ -1,0 +1,12 @@
+{
+  "deletion_count": 0,
+  "first_failure_index": 70,
+  "insertion_count": 3,
+  "longest_exact_prefix": 70,
+  "longest_exact_suffix": 4,
+  "match_count": 1501,
+  "normalized_edit_similarity": 0.9765777488614183,
+  "predicted_operation_count": 1537,
+  "reference_operation_count": 1534,
+  "substitution_count": 33
+}

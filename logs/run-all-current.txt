@@ -1,0 +1,3 @@
+﻿32052
+D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\logs\run-all-20260723-191824.out.log
+D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\logs\run-all-20260723-191824.err.log

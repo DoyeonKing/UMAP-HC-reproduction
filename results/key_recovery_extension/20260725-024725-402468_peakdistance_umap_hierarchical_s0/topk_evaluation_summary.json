@@ -1,0 +1,14 @@
+{
+  "best_topk_bit_accuracy": 0.6845703125,
+  "created_at_utc": "2026-07-25T14:16:23.984436+00:00",
+  "private_key_values_read": true,
+  "stage": "topk_posthoc_evaluation",
+  "top1000_hit": false,
+  "top100_hit": false,
+  "top10_hit": false,
+  "top1_bit_accuracy": 0.634765625,
+  "top1_complete_key_exact": false,
+  "true_key_candidate_cost": null,
+  "true_key_in_candidate_set": false,
+  "true_key_rank": null
+}

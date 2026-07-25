@@ -1,0 +1,32 @@
+{
+  "created_at_utc": "2026-07-25T12:33:08.192173+00:00",
+  "files": {
+    "generic_candidates.json": {
+      "sha256": "4c0ec0061d9b3f92d8ec5590d2ffe31a74a9977c82580e9fd5cc791e05489145",
+      "size_bytes": 15155
+    },
+    "generic_recovery_protocol.json": {
+      "sha256": "ef93f6d7c003390ba86849db6d548f9d0d155d3079624d4a5942c218f2119df1",
+      "size_bytes": 1051
+    },
+    "generic_soft_cost_metadata.json": {
+      "sha256": "421c00b55b93db04b9f416542193dc4c914724f40cda47128cd7addd8e1e857b",
+      "size_bytes": 402
+    },
+    "generic_soft_operation_costs.npy": {
+      "sha256": "e277bc0d432777c75531e191e5d5f2b2d34604b2d2522c2872116eb0bdd8db23",
+      "size_bytes": 24720
+    },
+    "generic_soft_operation_scores.csv": {
+      "sha256": "5d32c124de6f5c2919bb296f141217432ccfd6acdbf91870a292d402b2fbdec8",
+      "size_bytes": 90024
+    },
+    "public_field_audit.json": {
+      "sha256": "7705436a546b3883ba47ec4f57065ceb3149598cbc9456d1bd62691407ca23f6",
+      "size_bytes": 1856
+    }
+  },
+  "private_key_values_read_before_manifest": false,
+  "source_run": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-024725-402468_peakdistance_umap_hierarchical_s0",
+  "stage": "generic_candidate_manifest_before_public_verify_and_D_evaluation"
+}

@@ -1,0 +1,22 @@
+{
+  "python": "3.11.10 | packaged by conda-forge | (main, Oct 16 2024, 01:17:14) [MSC v.1941 64 bit (AMD64)]",
+  "executable": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpu_count": 20,
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "h5py": "3.11.0",
+    "matplotlib": "3.10.1",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "umap-learn": "0.5.7",
+    "pynndescent": "0.5.13",
+    "numba": "0.61.2",
+    "llvmlite": "0.44.0",
+    "seaborn": "0.13.2",
+    "PyYAML": "6.0.2"
+  },
+  "git_commit": null
+}

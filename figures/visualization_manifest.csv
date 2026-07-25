@@ -1,0 +1,21 @@
+﻿item,path,exists
+original full trace,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\figures\original_trace_full.png,True
+for_paper full trace,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\figures\for_paper_trace_full.png,True
+rough smoothed/candidate peak overlay,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\rough_peak_overlay.png,True
+candidate peak overlay,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\rough_peak_overlay.png,True
+local fine segmentation windows,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\fine_window_00_peak_215.png,True
+gradient and boundary localization,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\fine_window_01_peak_488855.png,True
+final segmentation boundary overlay,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\segmentation.png,True
+segment length distribution,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\segment_lengths.png,True
+operation waveform overlay,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\segment_waveform_overlay_by_recovered_operation.png,True
+PCA result,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-202314-625554_equidistant_pca_kmeans_s0\embedding_clusters.png,True
+t-SNE result,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-202755-933720_paper_sliding_tsne_hierarchical_s0\embedding_clusters.png,True
+UMAP result,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\embedding_clusters.png,True
+HC dendrogram,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\dendrogram.png,True
+UMAP + HC clusters,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\embedding_clusters.png,True
+post-hoc true-label embedding,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\embedding_posthoc_true_operations.png,True
+raw recovered S/M sequence,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\operation_sequence_grammar.png,True
+oracle/post-hoc S/M sequence,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\operation_sequence_oracle_posthoc.png,True
+recovered key bit correctness,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\results\runs\20260723-201532-131296_paper_sliding_umap_hierarchical_s0\recovered_key_robust_bit_correctness.png,True
+baseline metric comparison,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\figures\all_baseline_operation_accuracy.png,True
+multi-seed stability,D:\Desktop\资料准备\04_院校信息类\UMAP-HC-reproduction\figures\umap_seed_stability_operation_accuracy.png,True

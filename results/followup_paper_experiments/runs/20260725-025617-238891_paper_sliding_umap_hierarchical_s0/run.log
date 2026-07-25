@@ -1,0 +1,13 @@
+2026-07-25 02:56:17,317 INFO stage=load start
+2026-07-25 02:56:17,362 INFO stage=load complete shape=(2613120,)
+2026-07-25 02:56:19,890 INFO stage=preprocess start
+2026-07-25 02:56:19,903 INFO stage=preprocess complete
+2026-07-25 02:56:19,903 INFO stage=segment start method=paper_sliding
+2026-07-25 02:56:20,003 INFO stage=features start
+2026-07-25 02:56:24,032 INFO stage=segment complete segments=1538
+2026-07-25 02:56:24,032 INFO stage=features start
+2026-07-25 02:56:24,072 INFO stage=features complete shape=(1538, 2400)
+2026-07-25 02:56:24,072 INFO stage=embed start method=umap seed=0
+2026-07-25 02:56:28,051 INFO stage=embed complete shape=(1538, 2)
+2026-07-25 02:56:28,051 INFO stage=cluster start method=hierarchical
+2026-07-25 02:56:44,452 INFO stage=cluster complete metrics={'silhouette': 0.5856736898422241, 'davies_bouldin': 0.6706022199256908, 'calinski_harabasz': 2709.4651945081446, 'cluster_sizes': [926, 612], 'paper_mapping_robust_edit_distance': 181, 'sm_mapping_policy': 'larger cluster -> S; smaller cluster -> M', 'label_access': 'prediction stage did not read /metadata/D values'}

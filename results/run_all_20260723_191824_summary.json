@@ -1,0 +1,14 @@
+{
+  "run_log": "logs\\run-all-20260723-191824.out.log",
+  "csv": "results\\run_all_20260723_191824_summary.csv",
+  "main_count": 5,
+  "operation_accuracy_mean": 0.6739243807040418,
+  "operation_accuracy_std": 0.10462986429124241,
+  "operation_accuracy_best": 0.8057366362451108,
+  "operation_accuracy_worst": 0.5384615384615384,
+  "nmi_mean": 0.12710841879232054,
+  "nmi_std": 0.0923497162211622,
+  "key_bit_accuracy_mean": 0.49689803939590965,
+  "key_bit_accuracy_std": 0.010789648451110611,
+  "baseline_count": 4
+}

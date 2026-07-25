@@ -1,0 +1,18 @@
+{
+  "algorithm": "soft-cost top-k DP over legal square-and-multiply operation grammar",
+  "candidate_ranking_rule": "ascending total soft cost, then deterministic DP insertion order",
+  "contains_periodicity_prior": false,
+  "created_at_utc": "2026-07-25T12:33:08.185171+00:00",
+  "deletion_penalty": "skip cost = confidence + clipped length quality",
+  "insertion_penalty": "not used in exact-count DP branch",
+  "maximum_candidate_count": 8,
+  "private_key_values_read": false,
+  "public_verification_rule": "only if public_field_audit validates reference-D RSA consistency; otherwise mark unverified",
+  "semantic_mapping_policy": "minority cluster is M, majority cluster is S",
+  "soft_cost_normalization": "median nonzero absolute margin scaling",
+  "stage": "generic_recovery_protocol",
+  "substitution_penalty": "soft operation cost_S/cost_M",
+  "termination_condition": "processed 1537 observations, retained 1023 S and 511 M, skipped 3",
+  "timeout_memory_budget": "top_k<=16, single run, no unbounded search",
+  "top_k": 8
+}

@@ -1,0 +1,110 @@
+{
+  "S1_findpeaks_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-024624-659535_findpeaks_umap_hierarchical_s0",
+    "source": "for_paper",
+    "variant_id": "S1_findpeaks_for_paper",
+    "created_at": 1784918845.402469
+  },
+  "S2_peakdistance_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-024725-402468_peakdistance_umap_hierarchical_s0",
+    "source": "for_paper",
+    "variant_id": "S2_peakdistance_for_paper",
+    "created_at": 1784918900.1344945
+  },
+  "W70_sliding_window_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-024821-562764_paper_sliding_umap_hierarchical_s0",
+    "source": "for_paper",
+    "variant_id": "W70_sliding_window_for_paper",
+    "created_at": 1784918957.4504879
+  },
+  "W80_sliding_window_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-024917-452264_paper_sliding_umap_hierarchical_s0",
+    "source": "for_paper",
+    "variant_id": "W80_sliding_window_for_paper",
+    "created_at": 1784919013.0441327
+  },
+  "E_pca_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\E_pca_for_paper",
+    "source": "for_paper",
+    "variant_id": "E_pca_for_paper",
+    "created_at": 1784919059.568753
+  },
+  "E_tsne_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\E_tsne_for_paper",
+    "source": "for_paper",
+    "variant_id": "E_tsne_for_paper",
+    "created_at": 1784919110.7454436
+  },
+  "C_kmeans_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\C_kmeans_for_paper",
+    "source": "for_paper",
+    "variant_id": "C_kmeans_for_paper",
+    "created_at": 1784919157.244323
+  },
+  "C_kmedoids_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\C_kmedoids_for_paper",
+    "source": "for_paper",
+    "variant_id": "C_kmedoids_for_paper",
+    "created_at": 1784919203.6399891
+  },
+  "S1_findpeaks_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-025323-641989_findpeaks_umap_hierarchical_s0",
+    "source": "original",
+    "variant_id": "S1_findpeaks_original",
+    "created_at": 1784919260.2595062
+  },
+  "S2_peakdistance_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-025420-262724_peakdistance_umap_hierarchical_s0",
+    "source": "original",
+    "variant_id": "S2_peakdistance_original",
+    "created_at": 1784919317.2454305
+  },
+  "W70_sliding_window_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-025519-896525_paper_sliding_umap_hierarchical_s0",
+    "source": "original",
+    "variant_id": "W70_sliding_window_original",
+    "created_at": 1784919377.2388918
+  },
+  "W80_sliding_window_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-025617-238891_paper_sliding_umap_hierarchical_s0",
+    "source": "original",
+    "variant_id": "W80_sliding_window_original",
+    "created_at": 1784919435.4226127
+  },
+  "E_pca_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\E_pca_original",
+    "source": "original",
+    "variant_id": "E_pca_original",
+    "created_at": 1784919482.0414333
+  },
+  "E_tsne_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\E_tsne_original",
+    "source": "original",
+    "variant_id": "E_tsne_original",
+    "created_at": 1784919530.7678306
+  },
+  "C_kmeans_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\C_kmeans_original",
+    "source": "original",
+    "variant_id": "C_kmeans_original",
+    "created_at": 1784919577.3181705
+  },
+  "C_kmedoids_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\C_kmedoids_original",
+    "source": "original",
+    "variant_id": "C_kmedoids_original",
+    "created_at": 1784919622.732529
+  },
+  "S3_equidistant_for_paper": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-144611-078017_equidistant_umap_hierarchical_s0",
+    "source": "for_paper",
+    "variant_id": "S3_equidistant_for_paper",
+    "created_at": 1784962034.0495973
+  },
+  "S3_equidistant_original": {
+    "run_dir": "D:\\Desktop\\资料准备\\04_院校信息类\\UMAP-HC-reproduction\\results\\followup_paper_experiments\\runs\\20260725-144714-402362_equidistant_umap_hierarchical_s0",
+    "source": "original",
+    "variant_id": "S3_equidistant_original",
+    "created_at": 1784962095.8265495
+  }
+}

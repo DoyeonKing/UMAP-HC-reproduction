@@ -1,0 +1,16 @@
+{
+  "beam_soft_top1_bit_accuracy": 0.634765625,
+  "beam_top1000_hit": false,
+  "compared_bits": 1024,
+  "cost_difference": -4.874372245580389,
+  "created_at_utc": "2026-07-25T15:26:51.937849+00:00",
+  "exact_dp_complete_key_exact": false,
+  "exact_dp_top1_bit_accuracy": 0.7119140625,
+  "exact_dp_top1_cost": 504.99008545602044,
+  "first_wrong_bit": 32,
+  "hard_label_top1_bit_accuracy": 0.728515625,
+  "private_key_values_read": true,
+  "stage": "exact_dp_posthoc_evaluation",
+  "true_key_equals_exact_global_top1": false,
+  "true_key_path_cost": 509.8644577016008
+}

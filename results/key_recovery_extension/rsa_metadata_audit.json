@@ -1,0 +1,74 @@
+{
+  "created_at_utc": "2026-07-25T14:03:40.611847+00:00",
+  "fields": {
+    "D": {
+      "available": true,
+      "bit_lengths": {},
+      "dtype": "int32",
+      "max": 240,
+      "min": 240,
+      "shape": [
+        128
+      ]
+    },
+    "E": {
+      "available": true,
+      "bit_lengths": {},
+      "dtype": "int32",
+      "max": 65537,
+      "min": 65537,
+      "shape": []
+    },
+    "N": {
+      "available": true,
+      "bit_lengths": {},
+      "dtype": "int32",
+      "max": 253,
+      "min": 0,
+      "shape": [
+        128
+      ]
+    },
+    "ciphertext": {
+      "available": true,
+      "bit_lengths": {},
+      "dtype": "int32",
+      "max": 250,
+      "min": 0,
+      "shape": [
+        128
+      ]
+    },
+    "message": {
+      "available": false
+    },
+    "output": {
+      "available": false
+    },
+    "plaintext": {
+      "available": false
+    }
+  },
+  "h5_path": "D:\\Desktop\\资料准备\\04_院校信息类\\02_北邮网安-孙绍飞\\SPA-GPT-reproduction\\data\\3-FPGA_noDelay_RSA.h5",
+  "interpretations_tested": [
+    {
+      "D_bit_length": 1024,
+      "N_bit_length": 1023,
+      "byte_order": "big",
+      "ciphertext_bit_length": 1023,
+      "ciphertext_less_than_N": true,
+      "reference_D_public_formula_valid": false
+    },
+    {
+      "D_bit_length": 1024,
+      "N_bit_length": 1024,
+      "byte_order": "little",
+      "ciphertext_bit_length": 1024,
+      "ciphertext_less_than_N": true,
+      "reference_D_public_formula_valid": false
+    }
+  ],
+  "note": "If false, candidates cannot be filtered by public fields; this does not prove candidates are wrong.",
+  "public_verification_available": false,
+  "stage": "rsa_metadata_audit"
+}

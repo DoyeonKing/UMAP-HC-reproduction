@@ -1,0 +1,15 @@
+{
+  "contains_periodicity_prior": false,
+  "created_at_utc": "2026-07-25T14:13:59.210811+00:00",
+  "expected_full_bits": 1024,
+  "extra_low_confidence_bonus": 0.5,
+  "extra_operation_penalty": 1.25,
+  "max_observed_per_bit": 4,
+  "missing_operation_penalty": 1.75,
+  "observed_trace_bits": 1023,
+  "prepend_removed_prefix": "1",
+  "private_key_values_read": false,
+  "ranking_rule": "total_cost, then lexicographic bits, no D",
+  "stage": "soft_score_topk_recovery_config",
+  "top_k": 1000
+}

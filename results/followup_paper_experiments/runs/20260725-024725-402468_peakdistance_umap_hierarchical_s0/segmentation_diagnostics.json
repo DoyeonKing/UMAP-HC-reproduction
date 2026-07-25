@@ -1,0 +1,16 @@
+{
+  "candidate_peaks": 2058,
+  "selected_peaks": 1536,
+  "smoothing_window": 101,
+  "peak_distance": 1200,
+  "polarity": "absolute",
+  "baseline_note": "uses minimum peak distance and signal height; not paper Eq. (11)-(15)",
+  "trace_role": "for_paper_continuous",
+  "returned_count": 1537,
+  "detected_operation_count": 1537,
+  "reference_operation_count_read_during_prediction": false,
+  "detected_minus_reference": null,
+  "length_min": 136,
+  "length_max": 815591,
+  "length_median": 1592.0
+}

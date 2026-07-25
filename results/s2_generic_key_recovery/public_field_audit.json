@@ -1,0 +1,67 @@
+{
+  "byte_orders_tested": [
+    "big",
+    "little"
+  ],
+  "created_at_utc": "2026-07-25T12:29:51.911412+00:00",
+  "failure_cause_if_not_valid": "reference D does not satisfy pow(pow(ciphertext,D,N),E,N)==ciphertext for audited byte orders",
+  "field_shapes_types": {
+    "/metadata/E": {
+      "attrs": {},
+      "available": true,
+      "dtype": "int32",
+      "shape": []
+    },
+    "/metadata/M": {
+      "attrs": {},
+      "available": false,
+      "dtype": null,
+      "shape": null
+    },
+    "/metadata/N": {
+      "attrs": {},
+      "available": true,
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "/metadata/ciphertext": {
+      "attrs": {},
+      "available": true,
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "/metadata/message": {
+      "attrs": {},
+      "available": false,
+      "dtype": null,
+      "shape": null
+    },
+    "/metadata/plaintext": {
+      "attrs": {},
+      "available": false,
+      "dtype": null,
+      "shape": null
+    }
+  },
+  "h5_path": "D:\\Desktop\\资料准备\\04_院校信息类\\02_北邮网安-孙绍飞\\SPA-GPT-reproduction\\data\\3-FPGA_noDelay_RSA.h5",
+  "integer_conversion": "int.from_bytes(bytes(field_values), byte_order)",
+  "number_of_public_verification_vectors": 1,
+  "private_key_values_used_for_candidate_generation": false,
+  "private_key_values_used_for_ranking_or_selection": false,
+  "public_fields_available": {
+    "/metadata/E": true,
+    "/metadata/M": false,
+    "/metadata/N": true,
+    "/metadata/ciphertext": true,
+    "/metadata/message": false,
+    "/metadata/plaintext": false
+  },
+  "public_verification_usable_for_selection": false,
+  "reference_D_formula_audit_performed": true,
+  "reference_D_public_formula_valid": false,
+  "stage": "audit_public_fields"
+}

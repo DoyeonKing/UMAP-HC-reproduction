@@ -1,0 +1,48 @@
+{
+  "created_at_utc": "2026-07-25T12:34:00.645156+00:00",
+  "dataset_specific_periodicity_control": {
+    "bit_accuracy": 1.0,
+    "compared_bits": 1024,
+    "complete_key_exact": true,
+    "correct_prefix_length": 1024,
+    "first_wrong_bit": null,
+    "recovered_bit_length": 1024
+  },
+  "generic_selected": {
+    "bit_accuracy": 0.728515625,
+    "compared_bits": 1024,
+    "complete_key_exact": false,
+    "correct_prefix_length": 32,
+    "first_wrong_bit": 32,
+    "recovered_bit_length": 1024,
+    "selected_verified": false
+  },
+  "private_key_values_read": true,
+  "result_table": [
+    {
+      "bit_accuracy": 0.728515625,
+      "complete_key_exact": false,
+      "result": "generic_top1"
+    },
+    {
+      "bit_accuracy": 0.728515625,
+      "complete_key_exact": false,
+      "result": "generic_publicly_selected",
+      "verified": false
+    },
+    {
+      "bit_accuracy": 1.0,
+      "complete_key_exact": true,
+      "result": "dataset_specific_periodicity_control"
+    }
+  ],
+  "stage": "generic_posthoc_D_evaluation",
+  "top1": {
+    "bit_accuracy": 0.728515625,
+    "compared_bits": 1024,
+    "complete_key_exact": false,
+    "correct_prefix_length": 32,
+    "first_wrong_bit": 32,
+    "recovered_bit_length": 1024
+  }
+}
